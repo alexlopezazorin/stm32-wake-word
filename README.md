@@ -6,7 +6,9 @@ The firmware is **bare-metal**: no HAL and no CubeMX-generated code. Every perip
 
 
 
-<!-- Drag and drop docs/demo.mp4 here when editing this README on GitHub -->
+
+https://github.com/user-attachments/assets/9f8a8380-9384-46ae-a6d8-fbc0bb69e48f
+
 
 
 
